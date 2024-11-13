@@ -1,0 +1,3 @@
+- Go to: File -> Settings -> Project -> Project Structure
+- "Add Content Root" (Add path of giskard git here)
+- Mark folder "src" as Source Folder
